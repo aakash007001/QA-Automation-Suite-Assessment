@@ -1,0 +1,32 @@
+{
+  "executedAt": "2026-08-07T11:24:51.935Z",
+  "scenarios": [
+    {
+      "id": "SMK-006",
+      "status": "executed",
+      "observations": {
+        "paymentMethodVisible": true,
+        "paymentMethodValueBeforeSelection": "",
+        "confirmVisibleBeforeSelection": true,
+        "confirmEnabledBeforeSelection": false,
+        "confirmDisabledBeforeSelection": true,
+        "paymentMethodValueAfterSelection": "cash-on-delivery",
+        "confirmVisibleAfterSelection": true,
+        "confirmEnabledAfterSelection": true,
+        "confirmDisabledAfterSelection": false
+      }
+    },
+    {
+      "id": "REG-002",
+      "status": "executed",
+      "observations": {
+        "confirmEnabledBeforeFirstClick": true,
+        "paymentWasSuccessfulVisible": true,
+        "confirmVisibleAfterFirstClick": true,
+        "confirmEnabledAfterFirstClick": true,
+        "orderConfirmationVisible": false,
+        "thanksForYourOrderVisible": false
+      }
+    }
+  ]
+}

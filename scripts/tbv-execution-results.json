@@ -1,0 +1,129 @@
+{
+  "executedAt": "2026-08-07T11:08:43.798Z",
+  "baseUrl": "https://practicesoftwaretesting.com",
+  "scenarios": [
+    {
+      "id": "REG-001",
+      "status": "executed",
+      "observations": {
+        "oosCardsOnFirstPage": 1,
+        "selectedProduct": "Long Nose Pliers",
+        "productHref": "/product/01KZDY31R7PA2QF5XZMYQ4JK4T",
+        "addToCartDisabled": true,
+        "addToCartEnabled": false,
+        "navCartCountBeforeClickAttempt": 0,
+        "navCartCountAfterClickAttempt": 0,
+        "toastMessages": []
+      }
+    },
+    {
+      "id": "REG-003",
+      "status": "executed",
+      "observations": {
+        "controlsPresent": {
+          "email": true,
+          "password": true,
+          "loginSubmit": true
+        },
+        "urlBeforeSubmit": "https://practicesoftwaretesting.com/checkout",
+        "urlAfterSubmit": "https://practicesoftwaretesting.com/checkout",
+        "stillOnCheckout": true,
+        "signInTabVisible": true,
+        "billingFieldsVisible": false,
+        "proceed2GuestVisible": false,
+        "alertMessages": [
+          " Product added to shopping cart. "
+        ],
+        "matchedErrorSnippets": [
+          "invalid"
+        ],
+        "visibleErrorLikeTexts": [
+          "Product added to shopping cart.",
+          "Invalid email or password"
+        ]
+      }
+    },
+    {
+      "id": "REG-005",
+      "status": "error",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('[data-test=\"proceed-3\"]')\n    - locator resolved to <button disabled type=\"button\" awnextstep=\"\" data-test=\"proceed-3\" class=\"btn btn-success\">Proceed to checkout </button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    55 × waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+    },
+    {
+      "id": "SMK-006",
+      "status": "error",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('[data-test=\"proceed-3\"]')\n    - locator resolved to <button disabled type=\"button\" awnextstep=\"\" data-test=\"proceed-3\" class=\"btn btn-success\">Proceed to checkout </button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    55 × waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+    },
+    {
+      "id": "REG-006",
+      "status": "executed",
+      "observations": {
+        "productCountBefore": 9,
+        "firstThreeProductsBefore": [
+          " Combination Pliers ",
+          " Pliers ",
+          " Bolt Cutters "
+        ],
+        "searchTermUsed": "Pliers",
+        "productCountAfter": 4,
+        "firstThreeProductsAfter": [
+          " Combination Pliers ",
+          " Pliers ",
+          " Long Nose Pliers "
+        ],
+        "listingChanged": true,
+        "allNamesContainSearchTerm": true,
+        "pageShowsNoResultsMessage": false
+      }
+    },
+    {
+      "id": "REG-007",
+      "status": "executed",
+      "observations": {
+        "sortOptions": [
+          "",
+          "Name (A - Z)",
+          "Name (Z - A)",
+          "Price (High - Low)",
+          "Price (Low - High)",
+          "CO₂ Rating (A - E)",
+          "CO₂ Rating (E - A)"
+        ],
+        "firstFiveProductsDefault": [
+          " Combination Pliers ",
+          " Pliers ",
+          " Bolt Cutters ",
+          " Long Nose Pliers ",
+          " Slip Joint Pliers "
+        ],
+        "firstFivePricesDefault": [
+          "$14.15",
+          "$12.01",
+          "$48.41",
+          "$14.24",
+          "$9.17"
+        ],
+        "firstFiveProductsAfterSort": [
+          " Washers ",
+          " Flat-Head Wood Screws ",
+          " M4 Nuts ",
+          " Phillips Screwdriver ",
+          " Nuts and bolts "
+        ],
+        "firstFivePricesAfterSort": [
+          "$3.55",
+          "$3.95",
+          "$4.65",
+          "$4.92",
+          "$5.55"
+        ],
+        "listingOrderChanged": true,
+        "visiblePricesAscendingAfterLowToHighSort": true
+      }
+    },
+    {
+      "id": "REG-002",
+      "status": "error",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('[data-test=\"proceed-3\"]')\n    - locator resolved to <button disabled type=\"button\" awnextstep=\"\" data-test=\"proceed-3\" class=\"btn btn-success\">Proceed to checkout </button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    55 × waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+    }
+  ]
+}

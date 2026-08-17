@@ -1,0 +1,126 @@
+﻿ID,Type,Module,Scenario,Objective,Steps,Expected Result,Priority,Traceability,Automation Candidate
+SMK-001,Smoke,Home/Catalog,Home page loads with product catalog,Verify that the application home page is available and the product catalog is rendered.,"1. Open the application home page.
+2. Verify the page loads successfully.
+3. Verify Home navigation is visible.
+4. Verify at least one product card is displayed.
+5. Verify a product name is displayed.","1. Application home page loads successfully.
+2. Home navigation is visible.
+3. At least one product card is displayed.
+4. Product name is displayed for the available product.",High,"AC-04, BF-01",UI
+SMK-002,Smoke,Product Listing,Products listing route with search/sort controls,Verify that the Products listing page loads and exposes product discovery controls.,"1. Navigate to /#/products.
+2. Verify product cards are displayed.
+3. Verify product prices are displayed.
+4. Verify the search control is visible.
+5. Verify the sort control is visible.","1. Products listing page loads successfully.
+2. Product cards and prices are displayed.
+3. Search and sort controls are visible and available for interaction.",High,"AC-04, BF-01",UI
+SMK-003,Smoke,Cart,Add in-stock product to cart,Verify that an available product can be added to the shopping cart.,"1. Open the Products listing page.
+2. Dynamically identify a product that is currently in stock.
+3. Open the selected product's detail page.
+4. Verify Add to Cart is enabled.
+5. Click Add to Cart.
+6. Verify the cart navigation/count is updated.","1. Add to Cart is enabled for the selected in-stock product.
+2. Product is added successfully.
+3. A successful add-to-cart indication is displayed.
+4. Cart navigation/count reflects the added item.",High,"FR-03, BF-02",UI
+SMK-004,Smoke,Cart/Checkout,Cart shows line item and total,Verify that an added product is represented correctly in the cart and checkout can be initiated.,"1. Add an in-stock product to the cart.
+2. Navigate to the cart/checkout page.
+3. Verify the product title.
+4. Verify the product quantity.
+5. Verify the line price.
+6. Verify the cart total.
+7. Verify the Proceed control.","1. Cart/checkout page is displayed.
+2. Product title is displayed.
+3. Product quantity is displayed.
+4. Line price is displayed.
+5. Cart total is displayed.
+6. Proceed is enabled.",High,"FR-02, FR-03, BF-02",UI
+SMK-005,Smoke,Guest Checkout,Guest checkout E2E with double Confirm,Verify the complete guest checkout flow and the required two-step Confirm behavior for invoice generation.,"1. Add an in-stock product to the cart.
+2. Proceed to checkout.
+3. Select the Continue as Guest tab.
+4. Enter valid guest details.
+5. Complete the billing details.
+6. Proceed to the Payment step.
+7. Select Cash on Delivery.
+8. Click Confirm once.
+9. Verify the intermediate payment-success state.
+10. Click Confirm a second time.","1. Guest checkout fields are available after selecting Continue as Guest.
+2. Checkout reaches the Payment step after valid billing details.
+3. After the first Confirm, 'Payment was successful' is displayed and Confirm remains available.
+4. After the second Confirm, order confirmation is displayed.
+5. An invoice number matching INV-<digits> is displayed.",Critical,"AC-05, IR-01, BF-05, BF-07",UI
+SMK-006,Smoke,Payment,Confirm disabled until payment selected,Verify that final confirmation is gated by payment-method selection.,"1. Complete checkout billing and reach the active Payment step.
+2. Do not select a payment method.
+3. Verify the Confirm control state.
+4. Select Cash on Delivery.
+5. Verify the Confirm control state again.","1. Confirm is disabled before a payment method is selected.
+2. Cash on Delivery can be selected.
+3. Confirm becomes enabled after Cash on Delivery is selected.",High,"FR-04, BF-04",UI
+SMK-007,Smoke,Product Detail,Product detail core information,Verify that core product information and quantity controls are available on the product detail page.,"1. Open a valid product detail page.
+2. Verify the product name.
+3. Verify the product description.
+4. Verify the quantity increase control.
+5. Verify the quantity decrease control.","1. Product detail page loads successfully.
+2. Product name is displayed.
+3. Product description is displayed.
+4. Quantity increase and decrease controls are available.",Medium,"BF-01, BF-02",UI
+REG-001,Regression,Inventory/Cart,OOS product cannot be added,Verify that an out-of-stock product cannot be added to the cart.,"1. Open the Products listing page.
+2. Dynamically identify a product currently marked out of stock.
+3. Open the product detail page.
+4. Verify Add to Cart is disabled.
+5. Attempt to interact with Add to Cart.
+6. Check the cart navigation/count.","1. Add to Cart is disabled for the OOS product.
+2. The product is not added to the cart.
+3. Cart badge/count remains unchanged after the attempted interaction.
+4. No successful add-to-cart action is triggered.",High,"NE-01, DS-06",UI
+REG-002,Regression,Guest Checkout,Single Confirm does not complete invoice,Verify that the first Confirm action leaves checkout in the required intermediate state and does not complete the order.,"1. Complete guest checkout through the Payment step.
+2. Select Cash on Delivery.
+3. Click Confirm once.
+4. Verify the payment-success message.
+5. Verify Confirm remains enabled.
+6. Verify order confirmation is not displayed.
+7. Verify the final order-success message is not displayed.","1. 'Payment was successful' is visible after the first Confirm.
+2. Confirm remains enabled.
+3. Order confirmation is not visible.
+4. 'Thanks for your order' is not visible.
+5. The order is not completed after only one Confirm.",High,"AC-05, IR-01",UI
+REG-003,Regression,Authentication,Invalid login rejected,Verify that invalid checkout credentials are rejected and the user cannot progress to billing.,"1. Reach the checkout Sign In tab.
+2. Enter an invalid email address.
+3. Enter an invalid password.
+4. Submit the Sign In form.
+5. Observe the resulting message and checkout state.","1. 'Invalid email or password' is displayed.
+2. User remains on the Sign In state.
+3. Billing is not reached.",High,"NE-02, BF-03",UI
+REG-004,Regression,Guest Checkout,Guest fields hidden until Guest tab,Verify that guest-specific fields become available only after selecting the Continue as Guest tab.,"1. Reach the checkout page.
+2. Before selecting Continue as Guest, inspect the guest-specific fields.
+3. Select the Continue as Guest tab.
+4. Inspect the guest-specific fields again.","1. Guest-specific fields are not available/interactable before selecting Continue as Guest.
+2. Guest-specific fields become visible and interactable after selecting the tab.",Medium,"BF-07, G-04",UI
+REG-005,Regression,Billing,Billing blocks progress when incomplete,Verify that incomplete billing information prevents progression to the Payment step.,"1. Reach the Billing step.
+2. Leave all billing fields empty.
+3. Inspect the Proceed to Payment control.
+4. Attempt to proceed without entering billing information.
+5. Check whether the Payment step is reached.","1. Proceed to Payment is visible but disabled.
+2. Payment step is not reached.
+3. No field-level validation message text is asserted because none was observed in the verified execution.",High,NE-03,UI
+REG-006,Regression,Product Listing,Search filters listing,Verify that the product listing is filtered according to a valid search query.,"1. Navigate to /#/products.
+2. Record the initial visible product set.
+3. Enter 'Pliers' in the search field.
+4. Submit the search.
+5. Inspect the resulting product listing and visible product names.","1. Product listing changes from the initial set.
+2. Visible product names contain 'Pliers' for the tested query.
+3. Search results are displayed without an error for the tested query.",Medium,BF-01,UI
+REG-007,Regression,Product Listing,Sort changes listing,Verify the observed Price (Low - High) sorting behavior on the product listing.,"1. Navigate to /#/products.
+2. Record the initial visible product order/prices.
+3. Select Price (Low - High) from the sort control.
+4. Verify that the product listing order changes.
+5. Compare the visible first-page prices in sequence.","1. Product listing order changes after selecting Price (Low - High).
+2. Visible first-page prices are in ascending order.
+3. Verification of the other sort options and full pagination is outside the currently evidenced coverage.",Medium,BF-01,UI
+REG-008,Regression,Cart Navigation,Cart nav absent until item added,Verify the cart navigation state before and after adding an item.,"1. Open the home page before adding any item.
+2. Verify the cart navigation state.
+3. Add an in-stock product successfully.
+4. Verify the cart navigation state again.
+5. Verify the displayed cart quantity.","1. Cart navigation is absent before an item is added.
+2. Cart navigation becomes visible after a successful add.
+3. Cart quantity reflects the added item.",Medium,"FR-03, BF-02",UI

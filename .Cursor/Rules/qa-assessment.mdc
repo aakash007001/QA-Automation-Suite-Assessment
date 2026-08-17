@@ -1,0 +1,49 @@
+---
+description: QA AI Practical Assessment project rules
+alwaysApply: true
+---
+
+# QA AI Practical Assessment Rules
+
+## Project
+- Application Under Test: Practice Software Testing Toolshop
+- Framework: Playwright
+- Language: JavaScript
+- AI Tool: Cursor
+- Scope: UI and API testing
+
+## Testing Rules
+- Follow the assessment requirements and acceptance criteria provided in project documentation.
+- Keep UI and API tests maintainable and independently executable.
+- Categorize tests as Smoke or Regression.
+- Do not exceed 5–8 test cases of each type unless explicitly required.
+- Cover positive, negative, boundary, validation, error-handling, and important end-to-end scenarios.
+- Do not invent application behavior. Verify application behavior before implementing assertions.
+- For invoice generation, remember that the application requires the Confirm action to be performed twice.
+
+## Automation Rules
+- Prefer reusable Page Objects, API helpers, fixtures, and utilities.
+- Avoid hard-coded waits such as waitForTimeout unless technically justified.
+- Prefer reliable locators and meaningful assertions.
+- Do not duplicate existing utilities or page objects.
+- Do not overwrite existing files without reviewing their current implementation.
+- Keep UI and API automation logically separated.
+- Tests must be runnable from the project README.
+
+## AI Usage Rules
+- AI output must be reviewed and validated before being accepted.
+- When generating test cases, identify assumptions and missing coverage.
+- When generating automation code, explain important implementation decisions.
+- When debugging failures, inspect the actual error/log before proposing a fix.
+- Prefer small, focused changes rather than large rewrites.
+- Do not claim a test passes without execution evidence.
+
+## Assessment Evidence
+- Preserve meaningful prompt iterations.
+- Document AI-generated output and QA validation.
+- Record important refinements and debugging outcomes.
+- Maintain traceability:
+  Requirement → Test Scenario → Test Case → Automation → Execution Evidence.
+
+## Security
+- Never include credentials, tokens, secrets, client-sensitive data, or personal information in prompts, source code, logs, or documentation.

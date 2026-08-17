@@ -1,0 +1,38 @@
+{
+  "executedAt": "2026-08-07T11:12:01.081Z",
+  "scenarios": [
+    {
+      "id": "REG-005",
+      "status": "executed",
+      "observations": {
+        "fieldValuesWithEmptyBilling": {
+          "country": "",
+          "postal_code": "",
+          "house_number": "",
+          "street": "",
+          "city": "",
+          "state": ""
+        },
+        "proceed3Visible": true,
+        "proceed3EnabledWithEmptyBilling": false,
+        "paymentMethodVisibleBeforeAttempt": false,
+        "clickedProceed3BecauseEnabled": false,
+        "paymentMethodVisibleAfterAttempt": false,
+        "billingCountryStillVisible": true,
+        "pageContainsPaymentHeading": false,
+        "pageContainsBillingHeading": true,
+        "validationLikeTexts": []
+      }
+    },
+    {
+      "id": "runSmk006",
+      "status": "error",
+      "error": "proceed-3 remained disabled after billing fill"
+    },
+    {
+      "id": "runReg002",
+      "status": "error",
+      "error": "proceed-3 remained disabled after billing fill"
+    }
+  ]
+}

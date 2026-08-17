@@ -1,0 +1,1535 @@
+{
+  "baseUrl": "https://practicesoftwaretesting.com/",
+  "locators": [
+    {
+      "label": "home:navbar-brand-logo",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "a",
+        "text": "",
+        "attrs": {
+          "_ngcontent-ng-c2913155081": "",
+          "href": "/",
+          "class": "navbar-brand",
+          "title": "Practice Software Testing - Toolshop"
+        },
+        "css": null,
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": null
+    },
+    {
+      "label": "home:nav-home",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "a",
+        "text": "Home",
+        "attrs": {
+          "_ngcontent-ng-c2913155081": "",
+          "data-test": "nav-home",
+          "aria-current": "page",
+          "href": "/",
+          "class": "nav-link active"
+        },
+        "css": "[data-test=\"nav-home\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('nav-home')"
+    },
+    {
+      "label": "home:nav-categories",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Categories",
+        "attrs": {
+          "_ngcontent-ng-c2913155081": "",
+          "type": "button",
+          "data-test": "nav-categories",
+          "data-bs-toggle": "dropdown",
+          "aria-expanded": "false",
+          "class": "nav-link dropdown-toggle btn-link-style"
+        },
+        "css": "[data-test=\"nav-categories\"]",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('nav-categories')"
+    },
+    {
+      "label": "home:nav-contact",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "a",
+        "text": "Contact",
+        "attrs": {
+          "_ngcontent-ng-c2913155081": "",
+          "data-test": "nav-contact",
+          "routerlink": "/contact",
+          "class": "nav-link",
+          "href": "/contact"
+        },
+        "css": "[data-test=\"nav-contact\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('nav-contact')"
+    },
+    {
+      "label": "home:nav-sign-in",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "a",
+        "text": "Sign in",
+        "attrs": {
+          "_ngcontent-ng-c2913155081": "",
+          "data-test": "nav-sign-in",
+          "routerlink": "/auth/login",
+          "class": "nav-link",
+          "href": "/auth/login"
+        },
+        "css": "[data-test=\"nav-sign-in\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('nav-sign-in')"
+    },
+    {
+      "label": "home:nav-cart",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "home:product-grid-first-name",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "h5",
+        "text": "Combination Pliers",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "data-test": "product-name",
+          "class": "card-title"
+        },
+        "css": "[data-test=\"product-name\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('product-name')"
+    },
+    {
+      "label": "home:search-query",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "input",
+        "text": "",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "formcontrolname": "query",
+          "id": "search-query",
+          "data-test": "search-query",
+          "type": "text",
+          "class": "form-control ng-untouched ng-pristine ng-invalid",
+          "placeholder": "Search"
+        },
+        "css": "#search-query",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Search"
+      },
+      "playwrightRecommended": "page.getByTestId('search-query')"
+    },
+    {
+      "label": "home:search-submit",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Search",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "type": "submit",
+          "data-test": "search-submit",
+          "class": "btn btn-secondary"
+        },
+        "css": "[data-test=\"search-submit\"]",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('search-submit')"
+    },
+    {
+      "label": "home:sort",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "select",
+        "text": "Name (A - Z)\nName (Z - A)\nPrice (High - Low)\nPrice (Low - High)\nCO₂ Rating (A - E)\nCO₂ Rating (E - A)",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "aria-label": "sort",
+          "data-test": "sort",
+          "class": "form-select"
+        },
+        "css": "[data-test=\"sort\"]",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "sort"
+      },
+      "playwrightRecommended": "page.getByTestId('sort')"
+    },
+    {
+      "label": "listing:product-card-first",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "a",
+        "text": "Combination Pliers\nA\nB\nC\nD\nE\n$14.15",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "class": "card",
+          "style": "text-decoration: none; color: black;",
+          "data-test": "product-01KZDTN45NYZ9665ZV89TYBK05",
+          "href": "/product/01KZDTN45NYZ9665ZV89TYBK05"
+        },
+        "css": "[data-test=\"product-01KZDTN45NYZ9665ZV89TYBK05\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('product-01KZDTN45NYZ9665ZV89TYBK05')"
+    },
+    {
+      "label": "listing:product-name",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "h5",
+        "text": "Combination Pliers",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "data-test": "product-name",
+          "class": "card-title"
+        },
+        "css": "[data-test=\"product-name\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('product-name')"
+    },
+    {
+      "label": "listing:product-price",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "span",
+        "text": "$14.15",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "data-test": "product-price"
+        },
+        "css": "[data-test=\"product-price\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('product-price')"
+    },
+    {
+      "label": "listing:product-co2",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "listing:pagination",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "listing:filters",
+      "found": true,
+      "count": 2,
+      "visible": false,
+      "enabled": true,
+      "element": {
+        "tag": "a",
+        "text": "Filters",
+        "attrs": {
+          "_ngcontent-ng-c670033506": "",
+          "data-bs-toggle": "collapse",
+          "data-test": "filters",
+          "href": "#filters",
+          "role": "button",
+          "aria-expanded": "false",
+          "aria-controls": "collapseExample",
+          "class": "btn btn-secondary d-block d-md-none btn-block mb-3"
+        },
+        "css": "[data-test=\"filters\"]",
+        "role": "button",
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('filters')"
+    },
+    {
+      "label": "detail:product-name",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "h1",
+        "text": "Combination Pliers",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "product-name"
+        },
+        "css": "[data-test=\"product-name\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('product-name')"
+    },
+    {
+      "label": "detail:product-description",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "p",
+        "text": "Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excell",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "product-description",
+          "id": "description"
+        },
+        "css": "#description",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('product-description')"
+    },
+    {
+      "label": "detail:quantity",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "input",
+        "text": "",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "type": "number",
+          "min": "1",
+          "data-test": "quantity",
+          "id": "quantity-input",
+          "class": "form-control ng-untouched ng-pristine ng-valid",
+          "aria-labelledby": "Quantity",
+          "max": "99"
+        },
+        "css": "#quantity-input",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Quantity"
+      },
+      "playwrightRecommended": "page.getByTestId('quantity')"
+    },
+    {
+      "label": "detail:decrease-quantity",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "decrease-quantity",
+          "id": "btn-decrease-quantity",
+          "class": "btn btn-secondary",
+          "aria-label": "Decrease quantity"
+        },
+        "css": "#btn-decrease-quantity",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Decrease quantity"
+      },
+      "playwrightRecommended": "page.getByTestId('decrease-quantity')"
+    },
+    {
+      "label": "detail:increase-quantity",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "increase-quantity",
+          "id": "btn-increase-quantity",
+          "class": "btn btn-secondary",
+          "aria-label": "Increase quantity"
+        },
+        "css": "#btn-increase-quantity",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Increase quantity"
+      },
+      "playwrightRecommended": "page.getByTestId('increase-quantity')"
+    },
+    {
+      "label": "detail:add-to-cart",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Add to cart",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "add-to-cart",
+          "id": "btn-add-to-cart",
+          "class": "btn-success btn"
+        },
+        "css": "#btn-add-to-cart",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('add-to-cart')"
+    },
+    {
+      "label": "detail:add-to-favorites",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Add to favourites",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "add-to-favorites",
+          "id": "btn-add-to-favorites",
+          "class": "btn btn-warning"
+        },
+        "css": "#btn-add-to-favorites",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('add-to-favorites')"
+    },
+    {
+      "label": "detail:add-to-compare",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Compare",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "add-to-compare",
+          "class": "btn btn-outline-primary"
+        },
+        "css": "[data-test=\"add-to-compare\"]",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('add-to-compare')"
+    },
+    {
+      "label": "add-to-cart:add-to-cart-btn",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Add to cart",
+        "attrs": {
+          "_ngcontent-ng-c2605822289": "",
+          "data-test": "add-to-cart",
+          "id": "btn-add-to-cart",
+          "class": "btn-success btn"
+        },
+        "css": "#btn-add-to-cart",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('add-to-cart')"
+    },
+    {
+      "label": "add-to-cart:nav-cart",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "a",
+        "text": "1",
+        "attrs": {
+          "_ngcontent-ng-c2913155081": "",
+          "data-test": "nav-cart",
+          "aria-label": "cart",
+          "routerlink": "/checkout",
+          "class": "nav-link",
+          "href": "/checkout"
+        },
+        "css": "[data-test=\"nav-cart\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": "cart"
+      },
+      "playwrightRecommended": "page.getByTestId('nav-cart')"
+    },
+    {
+      "label": "add-to-cart:toast-success",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "div",
+        "text": "Product added to shopping cart.",
+        "attrs": {
+          "role": "alert",
+          "class": "ng-tns-c969959638-0 toast-message ng-star-inserted",
+          "aria-label": "Product added to shopping cart.",
+          "style": ""
+        },
+        "css": null,
+        "role": "alert",
+        "disabled": null,
+        "accessibleName": "Product added to shopping cart."
+      },
+      "playwrightRecommended": null
+    },
+    {
+      "label": "cart:cart-heading",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "cart:cart-product-name",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "cart:cart-quantity",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "input",
+        "text": "",
+        "attrs": {
+          "_ngcontent-ng-c2879330868": "",
+          "type": "number",
+          "data-test": "product-quantity",
+          "min": "1",
+          "class": "form-control quantity ng-untouched ng-pristine ng-valid",
+          "id": "quantity-01kzdtvp9ywvn2nkebmwq34fmj",
+          "max": "99"
+        },
+        "css": "#quantity-01kzdtvp9ywvn2nkebmwq34fmj",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Quantity for Combination Pliers"
+      },
+      "playwrightRecommended": "page.getByTestId('product-quantity')"
+    },
+    {
+      "label": "cart:cart-line-total",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "cart:cart-total",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "td",
+        "text": "$14.15",
+        "attrs": {
+          "_ngcontent-ng-c2879330868": "",
+          "data-test": "cart-total",
+          "class": "col-md-2 text-end"
+        },
+        "css": "[data-test=\"cart-total\"]",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('cart-total')"
+    },
+    {
+      "label": "cart:proceed-checkout",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Proceed to checkout",
+        "attrs": {
+          "_ngcontent-ng-c2879330868": "",
+          "data-test": "proceed-1",
+          "type": "button",
+          "awnextstep": "",
+          "class": "btn btn-success"
+        },
+        "css": "[data-test=\"proceed-1\"]",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('proceed-1')"
+    },
+    {
+      "label": "cart:proceed-checkout-link",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "cart:checkout-btn",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "cart:empty-cart",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "checkout:checkout-heading",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "checkout:street",
+      "found": true,
+      "count": 1,
+      "visible": false,
+      "enabled": true,
+      "element": {
+        "tag": "input",
+        "text": "",
+        "attrs": {
+          "formcontrolname": "street",
+          "data-test": "street",
+          "id": "street",
+          "type": "text",
+          "class": "form-control ng-untouched ng-pristine ng-valid",
+          "placeholder": "Your Street *"
+        },
+        "css": "#street",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Street"
+      },
+      "playwrightRecommended": "page.getByTestId('street')"
+    },
+    {
+      "label": "checkout:city",
+      "found": true,
+      "count": 1,
+      "visible": false,
+      "enabled": true,
+      "element": {
+        "tag": "input",
+        "text": "",
+        "attrs": {
+          "formcontrolname": "city",
+          "data-test": "city",
+          "id": "city",
+          "type": "text",
+          "class": "form-control ng-untouched ng-pristine ng-valid",
+          "placeholder": "Your City *"
+        },
+        "css": "#city",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "City"
+      },
+      "playwrightRecommended": "page.getByTestId('city')"
+    },
+    {
+      "label": "checkout:state",
+      "found": true,
+      "count": 1,
+      "visible": false,
+      "enabled": true,
+      "element": {
+        "tag": "input",
+        "text": "",
+        "attrs": {
+          "formcontrolname": "state",
+          "data-test": "state",
+          "id": "state",
+          "type": "text",
+          "class": "form-control ng-untouched ng-pristine ng-valid",
+          "placeholder": "State *"
+        },
+        "css": "#state",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "State"
+      },
+      "playwrightRecommended": "page.getByTestId('state')"
+    },
+    {
+      "label": "checkout:country",
+      "found": true,
+      "count": 1,
+      "visible": false,
+      "enabled": true,
+      "element": {
+        "tag": "select",
+        "text": "Your country *AlbaniaÅland IslandsAlgeriaAmerican SamoaAndorraAngolaAnguillaAntarcticaAntigua and BarbudaArgentinaArmeniaArubaAustraliaAustriaAzerbaijanBahamas (the)BahrainBangladeshBarbadosBelarusBel",
+        "attrs": {
+          "id": "country",
+          "data-test": "country",
+          "formcontrolname": "country",
+          "class": "form-select ng-untouched ng-dirty ng-valid",
+          "data-gtm-form-interact-field-id": "3"
+        },
+        "css": "#country",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Country"
+      },
+      "playwrightRecommended": "page.getByTestId('country')"
+    },
+    {
+      "label": "checkout:postal-code",
+      "found": true,
+      "count": 1,
+      "visible": false,
+      "enabled": true,
+      "element": {
+        "tag": "input",
+        "text": "",
+        "attrs": {
+          "formcontrolname": "postal_code",
+          "data-test": "postal_code",
+          "id": "postal_code",
+          "type": "text",
+          "class": "form-control ng-dirty ng-valid ng-touched",
+          "placeholder": "Your Postcode *",
+          "data-gtm-form-interact-field-id": "4"
+        },
+        "css": "#postal_code",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Postal code"
+      },
+      "playwrightRecommended": "page.getByTestId('postal_code')"
+    },
+    {
+      "label": "checkout:payment-method",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "select",
+        "text": "Choose your payment method\nBank Transfer\nCash on Delivery\nCredit Card\nBuy Now Pay Later\nGift Card",
+        "attrs": {
+          "data-test": "payment-method",
+          "id": "payment-method",
+          "formcontrolname": "payment_method",
+          "class": "form-select ng-untouched ng-pristine ng-invalid"
+        },
+        "css": "#payment-method",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Payment Method"
+      },
+      "playwrightRecommended": "page.getByTestId('payment-method')"
+    },
+    {
+      "label": "checkout:confirm-btn",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": false,
+      "element": {
+        "tag": "button",
+        "text": "Confirm",
+        "attrs": {
+          "data-test": "finish",
+          "type": "button",
+          "class": "btn btn-success",
+          "disabled": ""
+        },
+        "css": "[data-test=\"finish\"]",
+        "role": null,
+        "disabled": true,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('finish')"
+    },
+    {
+      "label": "checkout:confirm-role",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": false,
+      "element": {
+        "tag": "button",
+        "text": "Confirm",
+        "attrs": {
+          "data-test": "finish",
+          "type": "button",
+          "class": "btn btn-success",
+          "disabled": ""
+        },
+        "css": "[data-test=\"finish\"]",
+        "role": null,
+        "disabled": true,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('finish')"
+    },
+    {
+      "label": "payment:payment-method-select",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "select",
+        "text": "Choose your payment method\nBank Transfer\nCash on Delivery\nCredit Card\nBuy Now Pay Later\nGift Card",
+        "attrs": {
+          "data-test": "payment-method",
+          "id": "payment-method",
+          "formcontrolname": "payment_method",
+          "class": "form-select ng-untouched ng-dirty ng-valid",
+          "data-gtm-form-interact-field-id": "6"
+        },
+        "css": "#payment-method",
+        "role": null,
+        "disabled": false,
+        "accessibleName": "Payment Method"
+      },
+      "playwrightRecommended": "page.getByTestId('payment-method')"
+    },
+    {
+      "label": "payment:payment-method-label",
+      "found": true,
+      "count": 2,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "label",
+        "text": "Payment Method",
+        "attrs": {
+          "for": "payment-method",
+          "class": "visually-hidden"
+        },
+        "css": null,
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": null
+    },
+    {
+      "label": "confirm:first-before-click",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Confirm",
+        "attrs": {
+          "data-test": "finish",
+          "type": "button",
+          "class": "btn btn-success"
+        },
+        "css": "[data-test=\"finish\"]",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('finish')"
+    },
+    {
+      "label": "confirm:second-before-click",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "button",
+        "text": "Confirm",
+        "attrs": {
+          "data-test": "finish",
+          "type": "button",
+          "class": "btn btn-success"
+        },
+        "css": "[data-test=\"finish\"]",
+        "role": null,
+        "disabled": false,
+        "accessibleName": null
+      },
+      "playwrightRecommended": "page.getByTestId('finish')"
+    },
+    {
+      "label": "confirm:modal-after-first",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "confirmation:page-heading",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "confirmation:invoice-number",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "span",
+        "text": "INV-2026000005",
+        "attrs": {},
+        "css": null,
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": null
+    },
+    {
+      "label": "confirmation:invoice-success",
+      "found": true,
+      "count": 1,
+      "visible": true,
+      "enabled": true,
+      "element": {
+        "tag": "div",
+        "text": "Thanks for your order! Your invoice number is INV-2026000005.",
+        "attrs": {
+          "id": "order-confirmation",
+          "class": "col-md-6 offset-md-3 login-form-1 ng-star-inserted"
+        },
+        "css": "#order-confirmation",
+        "role": null,
+        "disabled": null,
+        "accessibleName": null
+      },
+      "playwrightRecommended": null
+    },
+    {
+      "label": "confirmation:invoice-total",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "confirmation:download-pdf",
+      "found": false,
+      "count": 0
+    },
+    {
+      "label": "confirmation:view-invoices",
+      "found": false,
+      "count": 0
+    }
+  ],
+  "steps": [
+    {
+      "step": "1-home",
+      "url": "https://practicesoftwaretesting.com/",
+      "title": "Practice Software Testing - Toolshop - v5.0",
+      "headings": [],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in EN Sort Name (A - Z) Name (Z - A) Price (High - Low) Price (Low - High) CO₂ Rating (A - E) CO₂ Rating (E - A) Price Range 0 200 1 100 Search Search X Search Filters By category: Categories Hand Tools Categories Hammer Hand Saw Wrench Screwdriver Pliers Chisels Measures Power Tools Categories Grinder Sander Saw Drill Other Categories Tool Belts Storage Solutions Workbench Safety Gear Fasteners By brand: Brands ForgeFlex Tools MightyCraft Hardware Sustainability: Eco-Friendly Products Show only eco-friendly products Combination Pliers A B C D E $14.15 Pliers A B C D E $12.01 Bolt Cutters A B C D E $48.41 Long Nose Pliers A B C D E Out of stock $14.24 Slip Joint Pliers A B C D E $9.17 Claw Hammer with Shock Reduction Grip A B C D E $13.41 Hammer A B C D E $12.58 Claw Hammer A B C D E $11.48 Thor Hammer A B C D E $11.14 « 1 2 3 4 5 » This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "2-product-listing",
+      "url": "https://practicesoftwaretesting.com/#/products",
+      "title": "Practice Software Testing - Toolshop - v5.0",
+      "headings": [],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in EN Sort Name (A - Z) Name (Z - A) Price (High - Low) Price (Low - High) CO₂ Rating (A - E) CO₂ Rating (E - A) Price Range 0 200 1 100 Search Search X Search Filters By category: Categories Hand Tools Categories Hammer Hand Saw Wrench Screwdriver Pliers Chisels Measures Power Tools Categories Grinder Sander Saw Drill Other Categories Tool Belts Storage Solutions Workbench Safety Gear Fasteners By brand: Brands ForgeFlex Tools MightyCraft Hardware Sustainability: Eco-Friendly Products Show only eco-friendly products Combination Pliers A B C D E $14.15 Pliers A B C D E $12.01 Bolt Cutters A B C D E $48.41 Long Nose Pliers A B C D E Out of stock $14.24 Slip Joint Pliers A B C D E $9.17 Claw Hammer with Shock Reduction Grip A B C D E $13.41 Hammer A B C D E $12.58 Claw Hammer A B C D E $11.48 Thor Hammer A B C D E $11.14 « 1 2 3 4 5 » This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "3-product-detail",
+      "url": "https://practicesoftwaretesting.com/product/01KZDTN45NYZ9665ZV89TYBK05",
+      "title": "Combination Pliers - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Combination Pliers",
+        "Specifications",
+        "Related products"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in EN Photo by Helinton Fantin on Unsplash. Combination Pliers PliersForgeFlex Tools $14.15 A B C D E Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site. Quantity Add to cart Add to favourites Compare Specifications Handle Material Bi-component Length 200mm Material Chrome Vanadium Steel Warranty 2years Weight 340g Related products Pliers More information Bolt C"
+    },
+    {
+      "step": "4-after-add-to-cart",
+      "url": "https://practicesoftwaretesting.com/product/01KZDTN45NYZ9665ZV89TYBK05",
+      "title": "Combination Pliers - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Combination Pliers",
+        "Specifications",
+        "Related products"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN Photo by Helinton Fantin on Unsplash. Combination Pliers PliersForgeFlex Tools $14.15 A B C D E Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site. Quantity Add to cart Add to favourites Compare Specifications Handle Material Bi-component Length 200mm Material Chrome Vanadium Steel Warranty 2years Weight 340g Related products Pliers More information Bolt"
+    },
+    {
+      "step": "5-cart",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Login",
+        "Continue as Guest",
+        "Billing Address",
+        "Payment"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Item Quantity Price Total Combination Pliers Quantity for Combination Pliers $14.15 $14.15 Total $14.15 Continue Shopping Proceed to checkout This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5 Product added to shopping cart."
+    },
+    {
+      "step": "6-sign-in-step",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Login",
+        "Continue as Guest",
+        "Billing Address",
+        "Payment"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Sign in Continue as Guest Login Email address * Password * Not yet an account? Register your account Forgot your Password? This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "6b-after-guest-submit",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Billing Address",
+        "Payment"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Continuing as guest: Test Guest (guest.test@example.com) Proceed to checkout This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "6c-billing-step",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Billing Address",
+        "Payment"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Billing Address Country Your country * Albania Åland Islands Algeria American Samoa Andorra Angola Anguilla Antarctica Antigua and Barbuda Argentina Armenia Aruba Australia Austria Azerbaijan Bahamas (the) Bahrain Bangladesh Barbados Belarus Belgium Belize Benin Bermuda Bhutan Bolivia (Plurinational State of) Bonaire, Sint Eustatius and Saba Bosnia and Herzegovina Botswana Bouvet Island Brazil British Indian Ocean Territory (the) Brunei Darussalam Bulgaria Burkina Faso Burundi Cabo Verde Cambodia Cameroon Canada Cayman Islands (the) Central African Republic (the) Chad Chile China Christmas Island Cocos (Keeling) Islands (the) Colombia Comoros (the) Congo (the Democratic Republic of the) Congo (the) Cook Islands (the) Costa Rica Croatia Cuba Curaçao Cyprus Czechia Côte d'Ivoire Denmark Djibouti Dominica Dominican Republic (the) Ecuador Egypt El Salvador Equatorial Guinea Eritrea Estonia Eswatini Ethiopia Falkland Islands (the) [Malvinas] Faroe Islands (the) Fiji Finland France French Guian"
+    },
+    {
+      "step": "6-checkout",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Billing Address",
+        "Payment"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Payment Payment Method Choose your payment method Bank Transfer Cash on Delivery Credit Card Buy Now Pay Later Gift Card Confirm This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "7-payment-method",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Billing Address",
+        "Payment"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Payment Payment Method Choose your payment method Bank Transfer Cash on Delivery Credit Card Buy Now Pay Later Gift Card Confirm This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "8-after-first-confirm",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Billing Address",
+        "Payment"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Payment Payment Method Choose your payment method Bank Transfer Cash on Delivery Credit Card Buy Now Pay Later Gift Card Payment was successful Confirm This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "9-after-second-confirm",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Billing Address"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Thanks for your order! Your invoice number is INV-2026000005. This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "step": "10-invoice-confirmation",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "title": "Checkout - Practice Software Testing - Toolshop - v5.0",
+      "headings": [
+        "Billing Address"
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Thanks for your order! Your invoice number is INV-2026000005. This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    }
+  ],
+  "flowNotes": [
+    {
+      "selectedProductHref": "/product/01KZDTN45NYZ9665ZV89TYBK05",
+      "selectedProductDataTest": "product-01KZDTN45NYZ9665ZV89TYBK05"
+    },
+    {
+      "countryOptionsSample": [
+        {
+          "value": "",
+          "text": "Your country *"
+        },
+        {
+          "value": "AL",
+          "text": "Albania"
+        },
+        {
+          "value": "AX",
+          "text": "Åland Islands"
+        },
+        {
+          "value": "DZ",
+          "text": "Algeria"
+        },
+        {
+          "value": "AS",
+          "text": "American Samoa"
+        }
+      ],
+      "usOption": {
+        "value": "UM",
+        "text": "United States Minor Outlying Islands (the)"
+      }
+    },
+    {
+      "filledBillingFields": {}
+    },
+    {
+      "paymentOptions": [
+        {
+          "value": "",
+          "text": "Choose your payment method",
+          "disabled": true
+        },
+        {
+          "value": "bank-transfer",
+          "text": "Bank Transfer",
+          "disabled": false
+        },
+        {
+          "value": "cash-on-delivery",
+          "text": "Cash on Delivery",
+          "disabled": false
+        },
+        {
+          "value": "credit-card",
+          "text": "Credit Card",
+          "disabled": false
+        },
+        {
+          "value": "buy-now-pay-later",
+          "text": "Buy Now Pay Later",
+          "disabled": false
+        },
+        {
+          "value": "gift-card",
+          "text": "Gift Card",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "note": "before-first-confirm",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Payment Payment Method Choose your payment method Bank Transfer Cash on Delivery Credit Card Buy Now Pay Later Gift Card Confirm This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "note": "after-first-confirm",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "buttons": [
+        {
+          "text": "Testing Guide",
+          "dataTest": null,
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "🐛 Bug Hunting",
+          "dataTest": null,
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "Categories",
+          "dataTest": "nav-categories",
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "EN",
+          "dataTest": "language-select",
+          "id": "language",
+          "disabled": false
+        },
+        {
+          "text": "Continue Shopping",
+          "dataTest": "continue-shopping",
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "Proceed to checkout",
+          "dataTest": "proceed-1",
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "Proceed to checkout",
+          "dataTest": "proceed-2-guest",
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "Proceed to checkout",
+          "dataTest": "proceed-3",
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "Confirm",
+          "dataTest": "finish",
+          "id": "",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "dataTest": "chat-toggle",
+          "id": "",
+          "disabled": false
+        }
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in 1 EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Payment Payment Method Choose your payment method Bank Transfer Cash on Delivery Credit Card Buy Now Pay Later Gift Card Payment was successful Confirm This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    },
+    {
+      "note": "after-second-confirm",
+      "url": "https://practicesoftwaretesting.com/checkout",
+      "buttons": [
+        {
+          "text": "Testing Guide",
+          "dataTest": null,
+          "id": ""
+        },
+        {
+          "text": "🐛 Bug Hunting",
+          "dataTest": null,
+          "id": ""
+        },
+        {
+          "text": "Categories",
+          "dataTest": "nav-categories",
+          "id": ""
+        },
+        {
+          "text": "EN",
+          "dataTest": "language-select",
+          "id": "language"
+        },
+        {
+          "text": "Continue Shopping",
+          "dataTest": "continue-shopping",
+          "id": ""
+        },
+        {
+          "text": "Proceed to checkout",
+          "dataTest": "proceed-1",
+          "id": ""
+        },
+        {
+          "text": "Proceed to checkout",
+          "dataTest": "proceed-2-guest",
+          "id": ""
+        },
+        {
+          "text": "Proceed to checkout",
+          "dataTest": "proceed-3",
+          "id": ""
+        },
+        {
+          "text": "",
+          "dataTest": "chat-toggle",
+          "id": ""
+        }
+      ],
+      "bodySnippet": "View the Documentation for this application. Practice Black Box Testing & Bug Hunting Testing Guide 🐛 Bug Hunting Home Categories Contact Sign in EN CART 1 SIGN IN 2 BILLING ADDRESS 3 PAYMENT 4 Thanks for your order! Your invoice number is INV-2026000005. This is a DEMO application (GitHub repo), used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash. v2.3 | Built 2026-07-17 | Angular 20.0.5"
+    }
+  ],
+  "dataTestAttributes": [
+    {
+      "dataTest": "notification-bar",
+      "tag": "div",
+      "text": "View the Documentation for this application.",
+      "id": null
+    },
+    {
+      "dataTest": "nav-home",
+      "tag": "a",
+      "text": "Home",
+      "id": null
+    },
+    {
+      "dataTest": "nav-categories",
+      "tag": "button",
+      "text": "Categories",
+      "id": null
+    },
+    {
+      "dataTest": "nav-hand-tools",
+      "tag": "a",
+      "text": "Hand Tools",
+      "id": null
+    },
+    {
+      "dataTest": "nav-power-tools",
+      "tag": "a",
+      "text": "Power Tools",
+      "id": null
+    },
+    {
+      "dataTest": "nav-other",
+      "tag": "a",
+      "text": "Other",
+      "id": null
+    },
+    {
+      "dataTest": "nav-special-tools",
+      "tag": "a",
+      "text": "Special Tools",
+      "id": null
+    },
+    {
+      "dataTest": "nav-rentals",
+      "tag": "a",
+      "text": "Rentals",
+      "id": null
+    },
+    {
+      "dataTest": "nav-contact",
+      "tag": "a",
+      "text": "Contact",
+      "id": null
+    },
+    {
+      "dataTest": "nav-sign-in",
+      "tag": "a",
+      "text": "Sign in",
+      "id": null
+    },
+    {
+      "dataTest": "language-select",
+      "tag": "button",
+      "text": "EN",
+      "id": "language"
+    },
+    {
+      "dataTest": "lang-de",
+      "tag": "a",
+      "text": "DE",
+      "id": null
+    },
+    {
+      "dataTest": "lang-el",
+      "tag": "a",
+      "text": "EL",
+      "id": null
+    },
+    {
+      "dataTest": "lang-en",
+      "tag": "a",
+      "text": "EN",
+      "id": null
+    },
+    {
+      "dataTest": "lang-es",
+      "tag": "a",
+      "text": "ES",
+      "id": null
+    },
+    {
+      "dataTest": "lang-fr",
+      "tag": "a",
+      "text": "FR",
+      "id": null
+    },
+    {
+      "dataTest": "lang-nl",
+      "tag": "a",
+      "text": "NL",
+      "id": null
+    },
+    {
+      "dataTest": "lang-tr",
+      "tag": "a",
+      "text": "TR",
+      "id": null
+    },
+    {
+      "dataTest": "product-title",
+      "tag": "span",
+      "text": "Combination Pliers",
+      "id": null
+    },
+    {
+      "dataTest": "product-quantity",
+      "tag": "input",
+      "text": "",
+      "id": "quantity-01kzdtvp9ywvn2nkebmwq34fmj"
+    },
+    {
+      "dataTest": "product-price",
+      "tag": "span",
+      "text": "$14.15",
+      "id": null
+    },
+    {
+      "dataTest": "line-price",
+      "tag": "span",
+      "text": "$14.15",
+      "id": null
+    },
+    {
+      "dataTest": "cart-total",
+      "tag": "td",
+      "text": "$14.15",
+      "id": null
+    },
+    {
+      "dataTest": "continue-shopping",
+      "tag": "button",
+      "text": "Continue Shopping",
+      "id": null
+    },
+    {
+      "dataTest": "proceed-1",
+      "tag": "button",
+      "text": "Proceed to checkout",
+      "id": null
+    },
+    {
+      "dataTest": "proceed-2-guest",
+      "tag": "button",
+      "text": "Proceed to checkout",
+      "id": null
+    },
+    {
+      "dataTest": "country",
+      "tag": "select",
+      "text": "Your country *AlbaniaÅland IslandsAlgeriaAmerican SamoaAndor",
+      "id": "country"
+    },
+    {
+      "dataTest": "postcode-lookup-hint",
+      "tag": "small",
+      "text": "Enter country, postal code and house number. We will fill in",
+      "id": null
+    },
+    {
+      "dataTest": "postal_code",
+      "tag": "input",
+      "text": "",
+      "id": "postal_code"
+    },
+    {
+      "dataTest": "house_number",
+      "tag": "input",
+      "text": "",
+      "id": "house_number"
+    },
+    {
+      "dataTest": "street",
+      "tag": "input",
+      "text": "",
+      "id": "street"
+    },
+    {
+      "dataTest": "city",
+      "tag": "input",
+      "text": "",
+      "id": "city"
+    },
+    {
+      "dataTest": "state",
+      "tag": "input",
+      "text": "",
+      "id": "state"
+    },
+    {
+      "dataTest": "proceed-3",
+      "tag": "button",
+      "text": "Proceed to checkout",
+      "id": null
+    },
+    {
+      "dataTest": "chat-toggle",
+      "tag": "button",
+      "text": "",
+      "id": null
+    }
+  ]
+}
